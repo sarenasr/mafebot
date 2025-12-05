@@ -35,3 +35,21 @@ Feliz cumpleaños mi hija hermosa🎉🎈🎂. Hoy celebro el regalo mas grande 
 ## Papá
 
 María. QUE CUMPLAS MUCHOS MÁS LLENA DE SALUD Y BUEN GENIO. 👏
+
+## Danna
+
+Mafelú, cuando hablo de ti hay una cualidad que nunca dejo atrás y es que tienes en ti cantidades infinitas de nobleza. Sin embargo, entrar en tu lista de personas dignas de rodearte no es fácil y por eso estoy muy agradecida de que me hayas permitido verte crecer y ser parte de aquellos con quienes compartes tu corazón gigante, mereces todo el amor del mundo. Te amo porque fuimos niñas juntas y espero poder compartir contigo el largo camino que nos queda por recorrer. Feliz cumpleaños, que cumplas muchísimos más. Att: Dannita. 💌
+
+## Silvia
+
+Feliz cumpleaños mi Mafe Lú, estoy demasiado feliz de tener la dicha de celebrarte un año más. Creo que no hay mejor cosa que poder crecer con alguien, conocer cada una de sus versiones y entender que llevamos toda una vida juntas haciendo todas esas cosas increíbles que uno se sueña de chiquita y que a veces parecen imposibles, no cambiaría por nada del mundo cada úno de los recuerdos que tenemos juntas. Gracias por ser mi hermanita mayor y recibirme hace dos años para aventurarnos en la vida juntas, porque así fuéramos solo dos adolescentes intentado sobrevivir logramos que un lugar tan frío se sintiera un poquito más como casa y que aunque ahora lo único que nos separe en distancia no sea solo una pared, nunca nos sentimos distantes. Me siento demasiado feliz de todo lo que hemos pasado juntas y de cómo poco a poco nos hemos convertido en familia, espero sepas que hoy y siempre en donde quepa yo cabemos las dos, que siempre seré incondicional para ti y que si la vida me lo permitiera volvería a elegirte como compañera de vida, en esta y todas. Te amo mucho amiga 🫶🏼🫶🏼
+
+## Esteban
+
+Hola, Mafe, ¿cómo vas?
+Te escribo para desearte un muy feliz cumpleaños. Espero que estés con todas las personas que te quieren y que pases un día increíble. Es una lástima no podernos ver en esta fecha, pero igual, desde acá, te mando muchas bendiciones.
+
+Ojalá podamos seguir haciendo muchas cosas chéveres, como el viaje y todos los planes que quedan pendientes, y también tener momentos graciosos como cuando cantamos Anuel o cuando nos reímos del cacas jajaja. En lo personal, me pareces una persona muy auténtica y muy graciosa, y por eso siento que vale la pena, al menos para mí, seguir siendo amigos.
+
+Que comas muy rico y que te emborraches jajaja.
+Muchos abrazos y nos vemos pronto. Te quiero mucho.
